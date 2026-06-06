@@ -1,0 +1,4 @@
+# GNN power flow model
+torch>=1.12
+torch-geometric>=2.0
+numpy>=1.20
